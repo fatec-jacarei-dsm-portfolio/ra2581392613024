@@ -3,7 +3,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: "Merriweather", serif;
+    font-family: Georgia, "Times New Roman", serif;
 }
 
 body{
@@ -302,9 +302,60 @@ section.projetos{
     opacity: .9;
 }
 
+/* FORMAÇÃO ACADÊMICA E OUTRAS INFORMAÇÕES */
+section.formacao,
+section.outras-informacoes{
+    padding: 60px 4%;
+}
+
+.informacao-card{
+    color: #fff;
+    background-color: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 18px;
+    padding: 30px;
+    margin-top: 35px;
+    line-height: 1.7;
+}
+
+.informacao-card h3{
+    color: #008cff;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.informacao-card p{
+    color: #ddd;
+}
+
+.informacao-card .informacao-destaque{
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.outras-informacoes-grid{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.outras-informacoes-grid .informacao-card{
+    margin-top: 35px;
+}
+
+.projeto-contribuicoes{
+    margin-top: 12px;
+}
+
 @media (max-width: 850px){
-    .projetos-grid{
+    .projetos-grid,
+    .outras-informacoes-grid{
         grid-template-columns: 1fr;
+    }
+
+    header nav ul li{
+        padding: 0 12px;
     }
 }
 
@@ -448,6 +499,52 @@ section.apresentacao{
     transform: translateY(-2px);
 }
 
+/* FORMAÇÃO ACADÊMICA E OUTRAS INFORMAÇÕES */
+section.formacao,
+section.outras-informacoes{
+    padding: 60px 4%;
+}
+
+.informacao-card{
+    color: #fff;
+    background-color: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 18px;
+    padding: 30px;
+    margin-top: 35px;
+    line-height: 1.7;
+}
+
+.informacao-card h3{
+    color: #008cff;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.informacao-card p{
+    color: #ddd;
+}
+
+.informacao-card .informacao-destaque{
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.outras-informacoes-grid{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.outras-informacoes-grid .informacao-card{
+    margin-top: 35px;
+}
+
+.projeto-contribuicoes{
+    margin-top: 12px;
+}
+
 @media (max-width: 850px){
     .apresentacao-card{
         grid-template-columns: 1fr;
@@ -485,5 +582,26 @@ section.apresentacao{
 
     .apresentacao-link{
         width: 100%;
+    }
+}
+
+@media (max-width: 600px){
+    header > .interface{
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    header nav ul{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    header nav ul li{
+        padding: 0;
+    }
+
+    .informacao-card{
+        padding: 22px;
     }
 }

@@ -3,11 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- GOOGLE FONTS-->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
-    <!-- FIM GOOGLE FONTS -->
     <link rel="stylesheet" href="style.css">
     <title>Portfólio - CAUA ISAQUE DOS SANTOS SILVA</title>
 </head>
@@ -26,7 +21,9 @@
                     <li><a href="#inicio">Início</a></li>
                     <li><a href="#especialidades">Especialidades</a></li>
                     <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#formacao">Formação</a></li>
                     <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#outras-informacoes">Outras informações</a></li>
                 </ul>
             </nav>
 
@@ -111,6 +108,17 @@
             </div><!--interface-->
         </section><!--sobre-->
 
+        <section class="formacao" id="formacao">
+            <div class="interface">
+                <h2 class="titulo">FORMAÇÃO <span>ACADÊMICA.</span></h2>
+                <div class="informacao-card">
+                    <h3>Faculdade de Tecnologia de Jacareí (Fatec)</h3>
+                    <p class="informacao-destaque">Tecnologia em Desenvolvimento de Software Multiplataforma</p>
+                    <p>Formação superior voltada ao desenvolvimento de software, abrangendo fundamentos de programação, desenvolvimento web, bancos de dados, engenharia de software e metodologias ágeis.</p>
+                </div>
+            </div>
+        </section><!--formacao-->
+
         <section class="projetos" id="projetos">
             <div class="interface">
                 <h2 class="titulo">MEUS <span>PROJETOS.</span></h2>
@@ -119,13 +127,13 @@
                     <article class="projeto-card">
                         <div class="projeto-numero">01</div>
 
-                        <p class="projeto-semestre">1DSM · 1º SEM. 2026</p>
+                        <p class="projeto-semestre">PROJETO ACADÊMICO</p>
                         <h3>Scrum Dungeon</h3>
 
                         <img class="projeto-imagem" src="images/scrumLogo.png" alt="Logo do projeto Scrum Dungeon">
 
                         <p class="projeto-descricao">
-                            Projeto desenvolvido no primeiro semestre, utilizando uma experiência em estilo RPG para ensinar conceitos de Scrum.
+                            Projeto acadêmico que utiliza uma experiência em estilo RPG para ensinar conceitos e práticas da metodologia Scrum.
                         </p>
 
                         <h4>Tecnologias</h4>
@@ -159,34 +167,67 @@
                         </a>
                     </article>
 
-                    <article class="projeto-card projeto-em-breve">
+                    <article class="projeto-card">
                         <div class="projeto-numero">02</div>
 
-                        <p class="projeto-semestre">2DSM · 2º SEM. 2026</p>
-                        <h3>ABP 2</h3>
+                        <p class="projeto-semestre">PROJETO ACADÊMICO</p>
+                        <h3>EcoByteMetrics</h3>
+
+                        <img class="projeto-imagem" src="images/ecobytemetrics.png" alt="Identidade visual do projeto EcoByteMetrics">
 
                         <p class="projeto-descricao">
-                            Projeto acadêmico do segundo semestre. Conteúdo em desenvolvimento.
+                            Plataforma web voltada à análise e ao monitoramento do consumo energético e da emissão de CO₂e de softwares, reunindo informações para acompanhar o impacto ambiental das aplicações.
                         </p>
 
                         <h4>Tecnologias</h4>
                         <div class="projeto-tecnologias">
-                            <span>...</span>
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>Node.js</span>
+                            <span>PostgreSQL</span>
+                            <span>Docker</span>
+                            <span>Git e GitHub</span>
+                            <span>Astah UML</span>
                         </div>
 
                         <h4>Minha participação</h4>
-                        <p class="projeto-descricao">
-                            As informações sobre minha participação serão adicionadas após a conclusão do projeto.
-                        </p>
+                        <p class="projeto-descricao"><strong>Product Owner (PO)</strong>, atuando na organização do trabalho da equipe com Scrum. Também participei diretamente de atividades técnicas:</p>
+                        <ul class="projeto-equipe projeto-contribuicoes">
+                            <li>Integração do agregador de métricas;</li>
+                            <li>Programação da coleta de métricas;</li>
+                            <li>Elaboração de diagramas no Astah UML;</li>
+                            <li>Implementação da rota de login;</li>
+                            <li>Implementação da emissão de JWT;</li>
+                            <li>Programação do envio das coordenadas.</li>
+                        </ul>
 
-                        <h4>Equipe</h4>
-                        <p class="projeto-descricao">
-                            Equipe será adicionada em breve.
-                        </p>
+                        <a class="projeto-link" href="https://github.com/pentascripts-organization/EcoByteMetrics" target="_blank" rel="noopener noreferrer">
+                            Ver repositório no GitHub →
+                        </a>
                     </article>
                 </div>
             </div>
         </section><!--projetos-->
+
+        <section class="outras-informacoes" id="outras-informacoes">
+            <div class="interface">
+                <h2 class="titulo">OUTRAS <span>INFORMAÇÕES.</span></h2>
+                <div class="outras-informacoes-grid">
+                    <article class="informacao-card">
+                        <h3>Metodologias de trabalho</h3>
+                        <p>Experiência acadêmica com a metodologia ágil Scrum, participando da organização e do acompanhamento das atividades em equipe. Na ABP do EcoByteMetrics, atuei como Product Owner (PO).</p>
+                    </article>
+                    <article class="informacao-card">
+                        <h3>Ferramentas e colaboração</h3>
+                        <p>Utilização de Git e GitHub para versionamento e colaboração, além do Astah UML para elaboração de diagramas e representação de sistemas.</p>
+                    </article>
+                    <article class="informacao-card">
+                        <h3>Interesses profissionais</h3>
+                        <p>Tenho interesse especial em desenvolvimento back-end, lógica de programação, integração de sistemas e bancos de dados, buscando ampliar continuamente meus conhecimentos.</p>
+                    </article>
+                </div>
+            </div>
+        </section><!--outras-informacoes-->
 
         <section class="apresentacao" id="apresentacao">
             <div class="interface">
@@ -208,10 +249,10 @@
                     </div>
 
                     <div class="apresentacao-texto">
-                        <p class="apresentacao-semestre">2DSM · 2026</p>
+                        <p class="apresentacao-semestre">APRESENTAÇÃO PROFISSIONAL</p>
                         <h3>Apresentação profissional</h3>
                         <p>
-                            Vídeo de apresentação profissional referente ao segundo semestre do curso de Desenvolvimento de Software Multiplataforma.
+                            Vídeo de apresentação profissional com informações sobre minha trajetória, meus conhecimentos e meus objetivos na área de desenvolvimento de software.
                         </p>
                     </div>
                 </div>
