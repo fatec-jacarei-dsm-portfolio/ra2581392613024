@@ -576,12 +576,12 @@ section.outras-informacoes{
     }
 
     .apresentacao-links{
-        flex-direction: column;
-        gap: 12px;
+        justify-content: center;
+        gap: 0;
     }
 
     .apresentacao-link{
-        width: 100%;
+        width: auto;
     }
 }
 

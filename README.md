@@ -17,4 +17,8 @@ Esse é o meu portfólio, Acesse-o para ver a minha trajetória do curso de Dese
 
 ---
 
+**Vídeos de Apresentação**
+
+🎤 2DSM - [Vídeo](LINK_VIDEO_2DSM)
+
 **FATEC Jacareí - Desenvolvimento de Software Multiplataforma**
